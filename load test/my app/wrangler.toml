@@ -1,0 +1,9 @@
+name = "db-sync-engine"
+main = "final.mjs"
+compatibility_date = "2024-01-01"
+
+[vars]
+SUPABASE_URL = "https://zzbgprciurgjjbzkepxg.supabase.co"
+
+[triggers]
+crons = ["0 * * * *"]
