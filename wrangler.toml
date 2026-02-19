@@ -1,0 +1,19 @@
+node_compat = true
+name = "my-app"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+SUPABASE_URL = "https://zzbgprciurgjjbzkepxg.supabase.co"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[queues.producers]]
+queue = "student-updates-queue"
+binding = "STUDENT_UPDATES_QUEUE"
+
+[[queues.consumers]]
+queue = "student-updates-queue"
+max_batch_size = 10
+max_batch_timeout = 30
